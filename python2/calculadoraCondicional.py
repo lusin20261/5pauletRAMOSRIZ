@@ -26,4 +26,12 @@ while True :
         num2 = int(num2)
         print("El resultado de la resta es:" , num1-num2)
 
-    elif opcion ==
+    elif opcion == "3":
+        print("¡Gracias  por usar mi calculadora")
+        break
+    else:
+        print("")
+
+print("====================================================")
+print("            ¡HASTA PRONTO!")
+print("====================================================")
